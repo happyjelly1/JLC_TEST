@@ -1,0 +1,5 @@
+# 文本文件：仓库内统一用 LF，Windows 检出时还原为 CRLF
+* text=auto
+
+# AWL 源文件必须保持 GBK+CRLF 原样，不做换行转换（补丁脚本按 CRLF 锚定）
+*.awl -text

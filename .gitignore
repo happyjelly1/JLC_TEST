@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# 备份和临时文件
+*.bak
+*.tmp
+~$*
+
+# Windows 系统文件
+Thumbs.db
+Desktop.ini
+
+# 密钥：永远不要提交
+.env
+*.pem
