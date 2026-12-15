@@ -1,0 +1,2 @@
+﻿
+{"ok":true,"value":{"query":"PCB_PrimitivePolyline","total":3,"matches":[{"name":"IPCB_PrimitivePolyline","comment":"折线图元","visibility":"public"},{"name":"IPCB_PrimitivePolylineModifyOptions","comment":"折线图元修改参数","visibility":"public"},{"name":"PCB_PrimitivePolyline","comment":"PCB & 封装 / 折线图元类","visibility":"public"}]},"logs":[],"durationMs":246}

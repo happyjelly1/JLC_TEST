@@ -1,0 +1,2 @@
+﻿
+{"ok":true,"value":{"query":"MathPolygon","total":4,"matches":[{"name":"ISYS_MathPolygonWithHoles","comment":"带孔洞的多边形","visibility":"public"},{"name":"PCB_MathPolygon","comment":"PCB & 封装 / 多边形数学类","visibility":"public"},{"name":"TSYS_MathPolygonGroup","comment":"多边形组","visibility":"public"},{"name":"TSYS_MathPolygonInput","comment":"多边形输入类型","visibility":"public"}]},"logs":[],"durationMs":283}

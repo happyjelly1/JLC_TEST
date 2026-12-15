@@ -1,0 +1,9 @@
+﻿
+{"ok":false,"error":{"code":"INVALID_ARGS","message":"methodName must be a non-empty string"}}
+lceda-pro.exe : INVALID_ARGS: methodName must be a non-empty string
+所在位置 行:1 字符: 631
++ ... in $items){ & $exe doc api --class-name $i[0] --method-name $i[1] 2>& ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (INVALID_ARGS: m...on-empty string:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

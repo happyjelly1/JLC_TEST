@@ -1,0 +1,9 @@
+﻿
+{"ok":false,"error":{"code":"DOC_QUERY_FAILED","message":"[help] eda 命名空间下不存在类型：IPCB_DrcRuleConfiguration; did you mean: PCB_Drc?"}}
+lceda-pro.exe : DOC_QUERY_FAILED: [help] eda 命名空间下不存在类型：IPCB_DrcRuleConfiguration; did you mean: PCB_Drc?
+所在位置 行:1 字符: 389
++ ... cCheckDetailedOptions')){ & $exe doc api --class-name $c 2>&1 | Out-F ...
++                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (DOC_QUERY_FAILE... mean: PCB_Drc?:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

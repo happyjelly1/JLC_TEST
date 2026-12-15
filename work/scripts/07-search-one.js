@@ -1,0 +1,2 @@
+﻿const r = await eda.lib_Device.search('0805 1k resistor', undefined, undefined, undefined, 3, 1);
+return r.map(x => ({ name: x.name, uuid: x.uuid, libraryUuid: x.libraryUuid, supplierId: x.supplierId, description: x.description, symbol: x.symbol, footprint: x.footprint, otherProperty: x.otherProperty ? { SupplierPart: x.otherProperty['Supplier Part'], ManufacturerPart: x.otherProperty['Manufacturer Part'] } : null }));

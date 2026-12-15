@@ -1,0 +1,9 @@
+﻿
+{"ok":false,"error":{"code":"DOC_QUERY_FAILED","message":"[help] eda.PCB_PrimitiveComponent 下不存在方法：setAttribute"}}
+lceda-pro.exe : DOC_QUERY_FAILED: [help] eda.PCB_PrimitiveComponent 下不存在方法：setAttribute
+所在位置 行:1 字符: 215
++ ... work\docs'; & $exe doc api --class-name PCB_PrimitiveComponent --meth ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (DOC_QUERY_FAILE...方法：setAttribute:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

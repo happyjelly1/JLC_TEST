@@ -1,5 +1,20 @@
 # 文本文件：仓库内统一用 LF，Windows 检出时还原为 CRLF
 * text=auto
 
+# 嘉立创 EDA 专业版 .eprj3 工程源文件（每行一条 JSON，UTF-8 + LF）：按原样保存，不做换行转换
+*.esch2 -text
+*.epcb2 -text
+*.epan2 -text
+*.eprj3 -text
+*.ecfg -text
+*.evar -text
+
 # AWL 源文件必须保持 GBK+CRLF 原样，不做换行转换（补丁脚本按 CRLF 锚定）
 *.awl -text
+
+# 二进制交付物：不做换行转换、不生成文本差异
+*.step binary
+*.zip binary
+*.png binary
+*.pdf binary
+*.xlsx binary

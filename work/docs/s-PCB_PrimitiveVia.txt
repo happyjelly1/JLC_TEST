@@ -1,0 +1,2 @@
+﻿
+{"ok":true,"value":{"query":"PCB_PrimitiveVia","total":4,"matches":[{"name":"EPCB_PrimitiveViaType","comment":"过孔类型","visibility":"public"},{"name":"IPCB_PrimitiveVia","comment":"过孔图元","visibility":"public"},{"name":"IPCB_PrimitiveViaModifyOptions","comment":"过孔图元修改参数","visibility":"public"},{"name":"PCB_PrimitiveVia","comment":"PCB & 封装 / 过孔图元类","visibility":"public"}]},"logs":[],"durationMs":254}

@@ -1,0 +1,28 @@
+﻿await new Promise(r => eda.sys_Timer.setTimeoutTimer('release-reopen-wait', 2500, r));
+const pid = (await eda.dmt_Project.getCurrentProjectInfo()).uuid;
+const proj = await eda.dmt_Project.getCurrentProjectInfo();
+const pages = await eda.dmt_Schematic.getAllSchematicPagesInfo();
+const page = pages[0];
+const schTab = await eda.dmt_EditorControl.openDocument(page.uuid);
+await eda.dmt_EditorControl.waitForDocumentReady(schTab, 60000);
+await eda.dmt_EditorControl.activateDocument(schTab);
+await eda.sch_Document.waitForAllDocsConsistent({ timeoutMs: 60000 });
+let schDrc = await eda.sch_Drc.check(true, false, true);
+let netlist = null;
+try { netlist = await eda.sch_Netlist.getNetlist('Protel2'); } catch (e) {}
+const pageAfter = await eda.dmt_Schematic.getSchematicPageInfo(page.uuid);
+const pcb = (await eda.dmt_Pcb.getAllPcbsInfo())[0];
+const pcbTab = await eda.dmt_EditorControl.openDocument(pcb.uuid);
+await eda.dmt_EditorControl.waitForDocumentReady(pcbTab, 60000);
+await eda.dmt_EditorControl.activateDocument(pcbTab);
+await new Promise(r => eda.sys_Timer.setTimeoutTimer('release-reopen-pcb-wait', 1200, r));
+let pcbDrc = await eda.pcb_Drc.check(true, false, true);
+const ids = await eda.pcb_PrimitiveComponent.getAllPrimitiveId();
+const comps = await eda.pcb_PrimitiveComponent.get(ids);
+const arr = Array.isArray(comps) ? comps : Object.values(comps);
+const d2 = arr.find(c => c.designator === 'D2');
+const lines = await eda.pcb_PrimitiveLine.getAllPrimitiveId();
+const vias = await eda.pcb_PrimitiveVia.getAllPrimitiveId();
+const pours = await eda.pcb_PrimitivePour.getAllPrimitiveId();
+const netCount = netlist ? (netlist.match(/^\($/gm) || []).length : null;
+return { project: proj.friendlyName, page: { name: page.name, pageSize: pageAfter?.titleBlockData?.['Page Size']?.value, size: pageAfter?.titleBlockData?.Size?.value, width: pageAfter?.titleBlockData?.Width?.value, height: pageAfter?.titleBlockData?.Height?.value }, schDrc, netCount, pcb: { compCount: ids.length, d2: d2 ? { x: d2.x, y: d2.y, offset: d2.supplierId, mpn: d2.manufacturerId } : null, lineCount: lines.length, viaCount: vias.length, pourCount: pours.length, pcbDrc } };

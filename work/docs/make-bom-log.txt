@@ -1,0 +1,6 @@
+﻿wrote H:\AI\deepseek\JLC\output\BOM.csv
+(1, 1, '2.2uF', 'C1', 'C0805', '2.2uF', 'CC0805KKX7R8BB225', 'YAGEO(国巨)', 'C277470', 'LCSC')
+(2, 4, '10uF', 'C2,C3,C6,C8', 'C0805', '10uF', 'CL21A106KAYNNNE', 'SAMSUNG(三星)', 'C15850', 'LCSC')
+(3, 3, '100nF', 'C4,C7,C9', 'C0805', '100nF', 'CC0805KRX7R9BB104', 'YAGEO(国巨)', 'C49678', 'LCSC')
+(4, 1, '10nF', 'C5', 'C0805', '10nF', 'CC0805KRX7R9BB103', 'YAGEO(国巨)', 'C83170', 'LCSC')
+(5, 1, 'NCD0805R1', 'D1', 'LED0805-RD', 'RED', 'NCD0805R1', '国星光电', 'C84256', 'LCSC')

@@ -1,0 +1,2 @@
+﻿
+{"ok":true,"value":{"query":"PCB_PrimitiveString","total":4,"matches":[{"name":"EPCB_PrimitiveStringAlignMode","comment":"文本对齐模式","visibility":"public"},{"name":"IPCB_PrimitiveString","comment":"文本图元","visibility":"public"},{"name":"IPCB_PrimitiveStringModifyOptions","comment":"文本图元修改参数","visibility":"public"},{"name":"PCB_PrimitiveString","comment":"PCB & 封装 / 文本图元类","visibility":"public"}]},"logs":[],"durationMs":236}

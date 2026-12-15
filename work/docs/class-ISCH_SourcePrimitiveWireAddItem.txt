@@ -1,0 +1,10 @@
+﻿
+{"ok":false,"error":{"code":"DOC_QUERY_FAILED","message":"[help] eda 命名空间下不存在类型：ISCH_SourcePrimitiveWireAddItem; did you mean: SCH_SourcePrimitiveWire?"}}
+lceda-pro.exe : DOC_QUERY_FAILED: [help] eda 命名空间下不存在类型：ISCH_SourcePrimitiveWireAddItem; did you mean: SCH_SourcePrimit
+iveWire?
+所在位置 行:1 字符: 633
++ ...  foreach($c in $classes){ & $exe doc api --class-name $c 2>&1 | Out-F ...
++                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (DOC_QUERY_FAILE...ePrimitiveWire?:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
