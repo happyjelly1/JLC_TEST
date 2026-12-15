@@ -16,6 +16,3 @@ Desktop.ini
 # 密钥：永远不要提交
 .env
 *.pem
-
-# 嘉立创 EDA 正占用着 output/project（它是 project/ 的旧副本）；在 EDA 里关闭工程后即可删除此目录
-/output/

@@ -2280,66 +2280,66 @@ Symbol
 19-217/GHC-YR1S2/6T
 Designator
 D2
-Unique ID
-gge33
-LCSC Part Name
-翠绿
-Supplier Part
-C2986059
-Manufacturer
-EVERLIGHT(亿光)
-Manufacturer Part
-19-217/GHC-YR1S2/6T
-Supplier Footprint
-0603
-JLCPCB Part Class
-Extended Part
-Datasheet
-
-Supplier
-LCSC
-3D Model Title
-LED0603-RD_GREEN
-Lamp Holder Type
--
-Illumination Color
-翠绿色
-Voltage - Forward(Vf)
--
-Power(Watts)
--
-Forward Current
--
-Wavelength - Dominant
--
-Peak Wavelength
--
-Diode Configuration
--
-Lens Color
--
-Color Temperature
--
-Luminous Intensity
--
-Viewing Angle
--
-Mounting Style
--
-Operating Temperature
--
-Name
-19-217/GHC-YR1S2/6T
-Description
-灯头类型:-;发光颜色:翠绿色;正向压降(Vf):-;功率:-;正向电流:-;波长:-;二极管配置:-;透镜颜色:-;色温:-;发光强度:-;发光角度:-;载带方式:-;工作温度:-;
-Reuse Block
+Value
+GREEN
+Channel ID
 
 Group ID
 
-Channel ID
+Reuse Block
 
-Value
-GREEN
+Description
+灯头类型:-;发光颜色:翠绿色;正向压降(Vf):-;功率:-;正向电流:-;波长:-;二极管配置:-;透镜颜色:-;色温:-;发光强度:-;发光角度:-;载带方式:-;工作温度:-;
+Name
+19-217/GHC-YR1S2/6T
+Operating Temperature
+-
+Mounting Style
+-
+Viewing Angle
+-
+Luminous Intensity
+-
+Color Temperature
+-
+Lens Color
+-
+Diode Configuration
+-
+Peak Wavelength
+-
+Wavelength - Dominant
+-
+Forward Current
+-
+Power(Watts)
+-
+Voltage - Forward(Vf)
+-
+Illumination Color
+翠绿色
+Lamp Holder Type
+-
+3D Model Title
+LED0603-RD_GREEN
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+0603
+Manufacturer Part
+19-217/GHC-YR1S2/6T
+Manufacturer
+EVERLIGHT(亿光)
+Supplier Part
+C2986059
+LCSC Part Name
+翠绿
+Unique ID
+gge33
 
 *
 ]

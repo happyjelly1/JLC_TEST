@@ -1,0 +1,2 @@
+
+{"ok":true,"value":{"designators":["R7@826,1238,r0","D1@1092,1238,r0","R8@1272,1238,r0","D2@1452,1238,r0","C4@1502,477,r0","U2@784,1160,r0","U1@1284,760,r0","Q1@1740,898,r0","U3@922,311.02,r0"],"errors":[],"chipLine":"'TP4056+DW01A+FS8205A+TLC555' @1240,245 fs45/lw6","drc":{"state":"passed","totalCount":0,"failedItems":0},"saved":true,"pdfSaved":true,"pdfSize":523513},"logs":[],"durationMs":4590}
